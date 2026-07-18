@@ -1,0 +1,7 @@
+PMO Project Plan
+
+1. Requirement Analysis
+2. Planning
+3. Execution
+4. Monitoring
+5. Closure
